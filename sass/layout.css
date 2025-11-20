@@ -1,0 +1,205 @@
+@charset "UTF-8";
+/*layout2.html*/
+@font-face {
+  font-family: "GMarket-Bold";
+  src: url("../Font/static/GmarketSansBold.woff");
+}
+@font-face {
+  font-family: "GMarket-Medium";
+  src: url("../Font/static/GmarketSansMedium.woff");
+}
+@font-face {
+  font-family: "GMarket-Light";
+  src: url("../Font/static/GmarketSansLight.woff");
+}
+/*개발 시작 전에 div에 border-box주고 시작해도 가능
+body에도 margin 0px 주면 나중에 편함 */
+div {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
+  font-family: "GMarket-Medium";
+}
+
+ul ol:hover {
+  background-color: rgb(61, 39, 254);
+  color: white;
+}
+
+ul {
+  width: 80%;
+}
+ul ol {
+  padding: 20px;
+  border: 1px solid #eee;
+}
+.alert-yello, .alert-blue, .alert-green {
+  font-size: small;
+  margin: 10px;
+  padding: 15px;
+  width: 80%;
+  font-family: "GMarket-Medium";
+}
+.alert-yello p a, .alert-blue p a, .alert-green p a {
+  font-family: "GMarket-Bold";
+}
+
+.alert-green {
+  background-color: #DFEFD7;
+  color: #497843;
+}
+
+.alert-blue {
+  background-color: #D9EDF7;
+  color: #3C7692;
+}
+
+.alert-yello {
+  background-color: #FCF8E3;
+  color: #907244;
+}
+
+.row {
+  overflow: hidden;
+}
+.row .col-12 {
+  float: left;
+  width: 100%;
+  border: 1px solid gray;
+  background-color: lavender;
+  padding: 20px;
+  margin-top: 10px;
+  height: 15px;
+  font-size: small;
+}
+.row .col-11 {
+  float: left;
+  width: 91.67%;
+  border: 1px solid gray;
+  background-color: lavender;
+  padding: 20px;
+  margin-top: 10px;
+  height: 15px;
+  font-size: small;
+}
+.row .col-10 {
+  float: left;
+  width: 83.33%;
+  border: 1px solid gray;
+  background-color: lavender;
+  padding: 20px;
+  margin-top: 10px;
+  height: 15px;
+  font-size: small;
+}
+.row .col-9 {
+  float: left;
+  width: 75%;
+  border: 1px solid gray;
+  background-color: lavender;
+  padding: 20px;
+  margin-top: 10px;
+  height: 15px;
+  font-size: small;
+}
+.row .col-8 {
+  float: left;
+  width: 66.67%;
+  border: 1px solid gray;
+  background-color: lavender;
+  padding: 20px;
+  margin-top: 10px;
+  height: 15px;
+  font-size: small;
+}
+.row .col-7 {
+  float: left;
+  width: 58.33%;
+  border: 1px solid gray;
+  background-color: lavender;
+  padding: 20px;
+  margin-top: 10px;
+  height: 15px;
+  font-size: small;
+}
+.row .col-6 {
+  float: left;
+  width: 50%;
+  border: 1px solid gray;
+  background-color: lavender;
+  padding: 20px;
+  margin-top: 10px;
+  height: 15px;
+  font-size: small;
+}
+.row .col-5 {
+  float: left;
+  width: 41.67%;
+  border: 1px solid gray;
+  background-color: lavender;
+  padding: 20px;
+  margin-top: 10px;
+  height: 15px;
+  font-size: small;
+}
+.row .col-4 {
+  float: left;
+  width: 33.3%;
+  border: 1px solid gray;
+  background-color: lavender;
+  padding: 20px;
+  margin-top: 10px;
+  height: 15px;
+  font-size: small;
+}
+.row .col-3 {
+  float: left;
+  width: 25%;
+  border: 1px solid gray;
+  background-color: lavender;
+  padding: 20px;
+  margin-top: 10px;
+  height: 15px;
+  font-size: small;
+}
+.row .col-2 {
+  float: left;
+  width: 16.67%;
+  border: 1px solid gray;
+  background-color: lavender;
+  padding: 20px;
+  margin-top: 10px;
+  height: 15px;
+  font-size: small;
+}
+.row .col-1 {
+  float: left;
+  width: 8.33%;
+  border: 1px solid gray;
+  background-color: lavender;
+  padding: 20px;
+  margin-top: 10px;
+  height: 15px;
+  font-size: small;
+}
+
+.row::after {
+  clear: both;
+  float: none;
+}
+
+@media screen and (min-width: 768px) {
+  .col-md-6 {
+    float: left;
+    width: 50%;
+    border: 1px solid gray;
+    background-color: lightgreen;
+    color: green;
+    padding: 20px;
+    margin-top: 10px;
+    height: 15px;
+    font-size: small;
+  }
+}/*# sourceMappingURL=layout.css.map */

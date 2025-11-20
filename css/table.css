@@ -1,0 +1,137 @@
+/*layout2.html*/
+@font-face {
+    font-family: "GMarket-Bold";
+    src: url("../Font/static/GmarketSansBold.woff");
+}
+@font-face {
+    font-family: "GMarket-Medium";
+    src: url("../Font/static/GmarketSansMedium.woff");
+}
+@font-face {
+    font-family: "GMarket-Light";
+    src: url("../Font/static/GmarketSansLight.woff");
+}
+div{
+    box-sizing: border-box;
+}
+body{
+    margin:0px;
+    font-family: "GMarket-Medium";
+}
+.cart-background{
+    width:100%;
+    padding:30px;
+    background-color: #c2d3de;
+}
+h3{
+    margin-left:258px;
+}
+.cart-table{
+    width:100%;
+    padding:10px;
+    max-width:700px;/*반응형을 염두에 둬서 max-width설정*/
+    margin:auto;
+    background-color: white;
+    border-radius: 10px;
+}
+
+img{
+    width:50px;
+}
+
+.cart-table td,.cart-table tr{
+    padding:15px;
+    border-top:1px solid #c2d3de;
+}
+
+/*ntn-child(n) selector 문법
+.cart-table th중 n째 나오는 th에 속성 적용*/
+
+.cart-table th:nth-child(2){
+    width:400px;
+}
+
+.btn{
+    padding:15px;
+    font-size:small;
+    border:none;
+    border-radius: 5px;
+    background-color: #294A70;
+    color:white;
+    cursor: pointer;/*cursor 종류 많음 골라써*/
+}
+/* 5/31 psudo-class - 인터랙티브 버튼 만들기
+일일히 외우지 말고 필요한 기능 찾아쓰기. 
+
+:hover 마우스 올릴때의 스타일
+순서는 무조건 hover-focus-active 순서로 지정해야한다*/
+.btn:hover{
+    background-color: coral;
+
+
+}
+/*zjt 커서 찍혔을때의 스타일 */
+.btn:focus{
+    background-color:blue;
+
+}
+/*마우스를 누르고 있을때의 속성 부여*/
+.btn:active{
+
+    color:red;
+    border:2px solid black;
+}
+
+.input-test{
+    font-size:20px;
+}
+
+.input-test:focus{
+    border:10px solid red;
+}
+
+.custom-link{
+    text-decoration: none;/*링크 기본 밑줄 없애주기 */
+    
+}
+.custom-link:link{
+    /*방문전 링크의 상태에 속성 부여*/
+    color:red;
+}
+.custom-link:visited{
+    /*방문후 링크의 상태에 속성 부여
+    기본 링크가 방문 후에 보라색 되는걸 없애줄 수 잇음 */
+    color:black;
+    text-decoration: none;
+}
+
+/*class 뼈대와 살점 분리해서 최대한 재사용*/
+/*미리 Utility Class 만들어버리고 나중에 html에 클래스 부여하기*/
+
+.f-small{
+    font-size:12px;
+}
+.f-mid{
+    font-size:16px;
+}
+
+.f-lg{
+    font-size:50px;
+}
+.main-btn{
+    padding:15px;
+    font-size:small;
+    border:none;
+    cursor:pointer;
+    color:white;
+
+}
+
+
+.bg-red{
+    background-color: red;
+}
+.bg-blue{
+    background-color: blue;
+}
+

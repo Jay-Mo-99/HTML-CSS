@@ -1,0 +1,40 @@
+.container{
+    width: 800px;
+    margin-left:auto;
+    margin-right:auto;
+
+}
+
+.blog-content{
+    width: 80%;
+    height:200px;
+
+    float:left;
+}
+
+
+.blog-profile-img{
+    width:50px;
+    float:left;
+}
+
+.blog-profile-namecard{
+    float:left;
+}
+
+.blog-profile-name,.blog-profile-date,
+.blog-content-content{
+    margin:0;
+}
+
+
+.blog-img{
+    width: 20%;
+    height:200px;
+    background-color: #B38491;
+    float:left;
+}
+.img-file{
+    width: 100%;
+    height: 100%;
+}

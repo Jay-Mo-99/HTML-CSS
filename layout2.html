@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <link href="">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link href="css/layout2.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+   
+    <title>Document</title>
+</head>
+
+<body style="margin:0px">
+
+
+
+    <nav class="as-background">
+        <div class="as-item" style="font-family:GMarket-Bold; font-size: large;">New Jeans</div>
+        <div style="flex-grow:5;"></div>
+        <div class="as-item" style="text-align: right;">Products</div>
+        <div class="as-item">Service</div>
+    </nav>
+
+
+   <!-- 6/1 flex로 정렬 
+    <div class="flex-container">
+        <div class="flex-item">1</div>
+        flex-grow는 자식 요소 박스 크기를 비율로 설정 가능 -->
+        <!--flex-grow:2는 flex-grow가 있는 다른 요소에 비해 2배만큼 차지한다는 뜻 -->
+        <!--<div class="flex-item" style="flex-grow:1">2</div>
+        <div class="flex-item" style="flex-grow:2">3</div>
+    </div>-->
+    <!-- 
+    <div class="flex-container">
+        <div class="flex-item">1</div>-->
+        <!--flex-grow는 자식 요소 박스 크기를 비율로 설정 가능 -->
+        <!--flex-grow:2는 flex-grow가 있는 다른 요소에 비해 
+            2배만큼 차지한다는 뜻 
+        
+        어떤 박스는 왼쪽으로 뭐 하고 오른쪽엔 뭐 배치하고 
+    이런식의 배치가 필요할때 자주 쓰임. 
+    가운데 박스만 채우기, 왼쪽 로고는 작게 만들기 이런식으로 -->
+        <!-- 
+        <div class="flex-item" style="flex-grow:1">2</div>
+        <div class="flex-item" style="flex-grow:2">3</div>
+    </div> -->
+
+
+
+
+
+    <div class="main-background">
+        <h4 class="main-title">NEWJEANS OFFICIAL <BR>LIGHT-STICK</h4>
+        <hr class="main-title-line">
+        <p class="sub-title-price">$77.70 (₩55,000) </p>
+        <p class="main-content pseudo" id="main-test-content">
+            NewJeans official light stick designed in the shape of NJ Tokki.
+            <br>You can customize it with parts made for the light stick.
+        </p>
+        <button class="main-button">Buy it</button>
+        <button class="detail-button">Detail</button>
+    </div>
+
+    <div class="explain-box">
+        <p class="blank"></p>
+        <h4 class="sub-title">EXTRA 10% OFF</h4>
+        <p class="sub-content">Sign up and recieve a 10% OFF</p>
+        <p class="sub-content">Welcome promo code!</p>
+        <button class="sub-button">SIGN UP NOW</button>
+    </div>
+
+
+    <br>
+    <!-- <input type="file" class="input-file"> -->
+    <input type="file" class="shadow-dom">
+    <input placeholder="Hi, I am input">
+    <input type="range">
+
+        <progress value="50" max="100"></progress>
+
+
+    <style>
+        input[type=file]::-webkit-file-upload-button{
+            background-color: magenta;
+            border:none;
+        }
+
+        input::-webkit-input-placeholder{
+            color:yellowgreen;
+        }
+        input[type=range]{
+            appearance: none;
+        }
+
+        input[type=range]::-webkit-slider-thumb{
+            appearance: none;
+            background-color:cadetblue;
+            width:20px;
+            height: 10px;
+            border-radius: 5px;
+
+        } 
+
+        
+        progress{
+            appearance: none;
+            background-image: white;
+            
+        }
+        progress::-webkit-progress-bar{
+            
+            background-color: #f1f2f6;
+
+
+            border-radius: 5px;
+            border-style:none;
+            
+        }
+        progress::-webkit-progress-value{
+            
+            background-color: #f1f2f6;
+            background-image: linear-gradient(315deg, #f1f2f6 0%, #c9c6c6 74%);
+            border-radius: 5px;
+            border-style:groove;
+        }
+    </style>
+
+    <!--6월 5일 예제
+        쉽게 font에 맞는 이미지 삽입 - font awesome library-->
+    <div class="product-container">
+        <div class="item">
+            <i class="fa-solid fa-cart-shopping fa-3x"></i>
+            <h4>Fast Shipping</h4>
+            <p>We ship faster than other shops</p>
+        </div>
+        <div class="item">
+            <i class="fa-solid fa-globe-asia fa-3x"></i>
+            <h4>Good Service</h4>
+            <p>Expect a lifelong service</p>
+        </div>
+        <div class="line-break"></div>
+        <div class="item">
+            <i class="fa-solid fa-user fa-3x"></i>
+            <h4>Free Coupons</h4>
+            <p>With new welcome gifts</p>
+        </div>
+        <div class="item">
+            <i class="fa-solid fa-tshirt  fa-3x"></i>
+            <h4>New Products</h4>
+            <p>See monthly new products</p>
+        </div>
+    </div>
+
+    <audio controls>
+        <source src="./video/bass.mp3">
+    </audio>
+    <video controls autoplay muted loop style="width:100%;">
+        <source src="./video/bridge.mp4" type="video/mp4">
+    </video>
+    
+    
+
+    <div class="shop-bg">
+        <div class="shop-container">
+            <div class="shop-item">
+                <div style="position: relative;">
+                    <!--overlay-black에 애니메이션을 
+                    주기 위한 overlay-wrap-->
+                    <div class="overlay-wrap">
+                        <div class="overlay-black"><p>$60</p></div>
+                    </div>
+
+                    <img src="./img/blue-rabbit.jpg">
+                </div>
+            </div>
+            <div class="shop-item">
+                <div style="position: relative;">
+                    <div class="overlay"></div>
+                    <img src="./img/grey-rabbit.jpg">
+                </div>
+            </div>
+            <div class="shop-item">
+                <div style="position: relative;">
+                    <div class="overlay"></div>
+                    <img src="./img/sticker.jpg">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!--width가 600이라는 뜻은 해당 tag가 600길이라는게 아니라
+    그 tag가 사용할 수 있는 content가 차지하는 폭이 600px이라는 뜻
+    그러니 padding이나 margin으로 더 큰 공간을 차지하는 것 처럼 보여도
+    결국 tag가 사용할 content의 width는 600px
+
+    solution:  box-sizing:border-box;-->
+    <!-- <div class="explain-box" style="padding:20px">
+        <p class="blank"></p>
+        <h4 class="sub-title">EXTRA 10% OFF</h4>
+        <p class="sub-content">Sign up and recieve a 10% OFF</p>
+        <p class="sub-content">Welcome promo code!</p>
+        <button class="sub-button">SIGN UP NOW</button>
+    </div> -->
+
+
+    <!-- 5/28form-input 강좌
+    각각의 요소 외우지 말고 필요할때 찾아봐서 써-->
+    <!--<form action="경로" method="get"></form>이 서버 개발 시작-->
+    
+    <!-- <form action="layout1.html"> -->
+        <!-- <input type="text" placeholder="abcde" name="name" class="text-input"> -->
+        <!--value는 미리 채운 값, 
+            placeholder도 미리 채웟지만 실제 값이 아님 
+        name으로 해당input의 name을 정해줄 수 있다. 서버 개발시 필수 -->
+        <!-- <input type="text" placeholder="abcde" name="age">
+        <input type="password" class="password-input">
+        <input type="email"> 
+        <input type="checkbox"> 
+        <input type="radio">
+        <input type="file">
+        <input type="button"> Button can go th the action way of form -->
+
+        <!-- <select>
+            <option></option>
+            <option>option 1</option>
+            <option>option 2</option>
+            <option>option 3</option>
+            <option>option 4</option>
+        </select> -->
+        <!-- <textarea rows="10">I am Text Area</textarea> -->
+        <!--Control the text area by myselft
+        rows로 미리 크기 셋팅 가능-->
+<!-- 
+        <button type="submit">Submit</button> -->
+        <!--submit으로 하면 action에 지정한 페이지로 이동-->
+    <!-- </form>
+     -->
+
+
+</body>
+
+</html>

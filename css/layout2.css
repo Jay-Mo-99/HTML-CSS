@@ -1,0 +1,583 @@
+/*layout2.html*/
+@font-face {
+    font-family: "GMarket-Bold";
+    src: url("../Font/static/GmarketSansBold.woff");
+}
+@font-face {
+    font-family: "GMarket-Medium";
+    src: url("../Font/static/GmarketSansMedium.woff");
+}
+@font-face {
+    font-family: "GMarket-Light";
+    src: url("../Font/static/GmarketSansLight.woff");
+}
+/*개발 시작 전에 div에 border-box주고 시작해도 가능
+body에도 margin 0px 주면 나중에 편함 */
+div{
+    box-sizing: border-box;
+}
+body{
+    margin:0px;
+    font-family: "GMarket-Medium";
+}
+.main-background{
+    position: relative;
+
+    width: 100%;
+    height: 800px;
+    background-image: url(../img/light-stick-background.png), url(../img/zero.png); /*배경 이미지 삽입 */
+    /*
+    *
+    배경 사이즈 조절
+    *
+    */
+    /*background-size: 100%; /*내 상위 태그의 100%만큼 배경 이미지 조절*/
+    background-size: cover;/* div 박스에 배경 이미지 꽉 채워라,배경 이미지 변경 허용 자주쓰임*/
+    /*background-size:contain;
+    /*div 박스가 남아도 좋으니 배경 이미지에 손상 가지 않게, 배경 이미지 안짤리게*/
+    background-position:center;/*배경 이미지를 가운데부터 채워라. 자주 쓰임*/
+    /*background-attachment: fixed;/*스크롤 시 배경 고정*/
+    /*배경이미지는 꽉 차지 않으면 반복된다*/
+    background-repeat: no-repeat;/*배경 이미지 반복을 막는다*/
+    /*filter: brightness(170%);/*배경 이미지 색 보정 가능, 하지만 배경 이미지 내부에 엘레멘트 있다면 그것도 동시에 적용됨*/
+    
+    /*margin-collapse 현상 해결하기*/
+    padding:1px; /*상위 element에 padding을 조금 넣어주기 -> 테두리가 안겹치게 되어서 자식 element와 별도의 margin으로 분리됨 */
+}
+
+.main-title{
+    font-family: "GMarket-Bold";
+    position: absolute;
+    color:white;
+    font-size:70px;
+    /*margin-top:100px;/*바로 글씨에 margin을 주면 main-background div도 margin의 영향을 받음. margin collapse현상 */
+/*marign-collapse 현상 때문에 h4에만 margin을 주어도 상위 elements인 div도 margin의 영향을 받음 */
+
+    top:20px;
+    right:100px;
+    text-align: right;
+    padding:1px;
+    width:50%
+
+}
+.main-title-line{
+    position: absolute;
+    top:370px;
+    right:100px;
+    text-align: right;
+    padding:1px;
+    width: 600px;
+    color:white;
+
+}
+
+.sub-title-price{
+    font-family: "GMarket-Medium";
+    color:white;
+    font-size:45px;
+    position: absolute;
+    top:370px;
+    right:100px;
+    text-align: right;
+    padding:1px;
+    width:50%;
+    text-align: right;
+}
+
+/* #main-test-content{
+    color:green;
+} */
+
+.input-file::file-selector-button{
+    background-color: #009BFF;
+    border:none;
+    padding:20px;
+}
+.input-file::file-selector-button:hover{
+    background-color: red;
+}
+
+
+.pseudo::before{
+    content:"Hi";
+
+    color:red;
+    font-size:x-large;
+}
+ 
+.pseudo::after{
+    content:"Hi";
+
+    color:red;
+    font-size:x-large;
+
+    clear:both;
+    float:none;
+}
+/*point 22*/
+div.main-background p.main-content{
+    color:white;
+}
+/*point 21*/
+div.main-background .main-content{
+    color:blue;
+}
+/*point 20*/
+.main-background .main-content{
+    color:white;
+}
+/*point 10: basic class name*/
+.main-content{
+    font-family: "GMarket-Light";
+    position: absolute;
+    color: red;
+    top:490px;
+    right:100px;
+    font-size:20px;
+    width:50%;
+    text-align: right;
+    padding:0px;
+}
+
+
+
+.main-button{
+    width:250px;
+    padding:15px;
+    font-size:20px;
+    background:#009BFF;
+    color:white;
+    border:none;
+    border-radius: 5px;
+    /*margin 말고 position으로 좌표 설정 가능*/
+    /* margin-top: 150px;
+    margin-left:1500px; */
+    position:relative;/*좌표 이동 가능
+    내 원래 위치를 기준으로 top left right bottom 이동
+    float 같은 개념으로 공중에 떠있음*/
+    top:600px;
+    right:100px;
+    left:1000px;
+
+}
+
+.detail-button{
+    width:250px;
+    padding:15px;
+    font-size:20px;
+    border:none;
+    border-radius: 5px;
+    background:#bebfbf;
+    position:absolute;
+    /*position:relative; /*내 현재 위치로부터 좌표이동*/
+    /*position:static;/*좌표이동 하지마*/
+    /*position:fixed;/*현 화면 고정*/
+    /*position:absolute;/*position:relative를 가진 부모 tag 기준*/
+    /*left:0;
+      right:0;
+      margin:auto;
+      width:150px; /*position absolute로 설정하고 left,right 0놓고 margin auto
+      이후 width 설정하면 부모 tag의 가운데에 정렬 가능 */
+    top:600px;
+    right:100px;
+    left:1350px;
+
+}
+
+/*position Assignment*/
+
+.explain-box{
+    border-radius: 20px;
+    /*반응형 레이아웃, width / max-width 꼭 알자*/
+    width: 50%; /*
+    부모요소의 50% -> 웹페이지의 크기 변화에 같이 변함
+    모바일 웹 둘다 되는 반응형 레이아웃 만들땐 width %가 나음*/
+    max-width:600px;/*50%는 맞지만 600px 이상으로 커지진 않아 */
+    height: 400px;
+    background:#C0CFE3;
+    margin:auto;
+    text-align: center;
+    color:black;
+    /* position:absolute;
+    top:700px;
+    left:0;
+    right:0;
+    margin:auto; */
+    padding:20px;
+
+
+    /*position Assignment Solution*/
+    position:relative;
+    top:-40px;
+    box-sizing:border-box;/*width에 padding margin 다 포함 */
+    /*box-sizing:content-box;/*box-sizing 아무것도 안준것과 같은 효과*/
+
+}
+
+.blank{
+    height:2px;
+}
+.sub-title{
+    font-family: "GMarket-Bold";
+    color:black;
+    font-size:45px;
+    margin-bottom:50px;
+}
+.sub-content{
+    font-family: "GMarket-Medium";
+    color:black;
+    font-size:24px;
+    margin:0;
+}
+
+.sub-button{
+    margin-top:50px;
+    padding:15px;
+    background:#C0CFE3;
+    font-family: "GMarket-Medium";
+    border-radius: 5px;
+}
+
+/*
+5/28 input output
+*/
+/*form 꾸미기*/
+/* input[type=text]{
+    padding:10px;
+    font-size:16px;
+    /* border: 2px solid black; */
+    /*border-radius: 5px;
+} 
+*/
+.password-input{
+    padding:10px;
+    font-size:16px;
+    border: 2px solid red;
+    border-radius: 5px;
+}
+
+/*
+5/28 assignment
+*/
+
+
+
+.contact-form{
+
+    position: relative;
+    background-color:black;
+    margin:30px;
+}
+
+.contact-box{
+    border: 2px none red;
+    color:black;
+    padding:50px;
+    width:30%;
+
+    margin:auto;
+    text-align: left;
+    background-color: white;
+    position:absolute;
+    left:200px;
+    right:200px;
+
+}
+
+h4{
+    
+    font-family: "GMarket-Bold";
+}
+input{
+    border-radius: 5px;
+    border: 0.1px solid black;
+}
+
+
+input[type=email]{
+    border: 0.5px solid black;
+    padding:10px;
+    width:90%;
+}
+
+.name-input{
+    width: 37%;
+    padding:10px;
+}
+
+textarea{
+    width:95%
+}
+
+.blank{
+    width:500px;
+}
+
+input[type=checkbox]{
+    background-color: gray;
+
+}
+.submit-button{
+    position:absolute;
+    background-color: orange;
+    border: 0.5px none black;
+    text-align: center;
+    color:white;
+    padding:10px;
+    border-radius: 5px;
+    width:150px;
+    top:540px;
+    height: 35px;
+    left:310px;
+    
+}
+
+/*6월 4일*/
+.test-box{
+    font-size:15px;
+    width:20em;/*300px*/
+    /*width:30rem;/*
+    
+    Responsive Webpage 만들때 쓰는 단위
+
+    * vw 브라우저 폭에 비례
+    * vh 브라우저 높이에 비례 
+    * rem html 기본 폰트(16px) 사이즈에 비례
+
+        * rem의 기본 폰트 기준 바꾸는 방법
+        html tag에 style로 기본 폰트 사이즈를 키운다거나
+        브라우저 setting에서 기본 폰트 사이즈를 키운다면 
+        그 키운 사이즈가 기본폰트사이즈가 되어서
+        rem으로 설정한 다른 값들의 기준에 영향을 준다 
+
+        * rem 용도 
+        1) 폰트사이즈나 특정 객체의 크기를 깨짐 없이 한꺼번에 키울때 사용. 
+        2) typography 디자인 할때 px외우기 귀찮아서 한다 
+
+
+    * em font-size의 X배 
+
+    많이 쓸일 없으니 이해만 해
+
+
+    
+    2. */
+    height: 50rem;
+    background-color: gray;
+}
+
+
+/*6월 2일 숙제*/
+.as-background{
+    display:flex;
+    width:100%;
+    height:80px;
+    background-color: white;
+    color:black;
+    font-family: "GMarket-Medium";
+    padding:10px;
+    /*자식 요소의 부모요소 내 정렬*/
+    align-items:center;
+    
+  
+}
+
+.as-item{
+    margin-right:30px;
+    padding:10px;
+}
+
+
+
+/*6월 1일 display:flex*/
+/*6/1 display:flex*/
+.flex-item{
+    width:50px;
+    height:100px;
+    background-color:grey;
+    margin:5px;
+
+
+    
+}
+
+.flex-container{
+
+
+
+    display:flex;/*부모 태그에 display:flex하면 알아서 가로 정렬*/
+/*display:inline + table의 요소를 합친 개념
+-> 자식 요소를 width:100%해도 다 안찬다, */
+
+    /*자식 엘레멘트간의 간격 조정 */
+    justify-content: center;/*가로로 배치된 요소의 간격을 쉽게 바꿀 수 있다\*/
+    /*요소 세로 정렬*/
+    flex-direction: column; 
+     /*요소 가로 정렬*/
+    /*flex-direction: row;*?
+
+    /*flex-wrap:wrap;/*자식 요소가 너무 크거나 등 넘칠때 넘치지 않게 해줌*/
+
+    /*자식요소의 위치를 부모 요소 기준으로 설정하는 방법*/
+    /*1)부모요소에 height 나 width를 설정한다 
+      2) align-items로 자식요소의 위치를 정한다 */
+    
+      height:500px;
+      align-items: flex-start;/*자식요소를 부모요소의 맨 밑으로*/
+      
+
+
+      
+}
+
+/*6월 5일 예제*/
+.product-container{
+    
+    display: flex;
+    margin: 30px;;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+
+}
+
+.product-container .item{
+    padding:50px;
+}
+
+/*font-awesome에 있는 기본 이모티콘들 그림 수정하는 법*/
+.product-container i{
+    background-color: black;
+    width:100px;
+    height: 100px;
+    border-radius: 50px;
+    padding-top:25px;
+    box-sizing:border-box;
+    color:white;
+    margin-top: 30px;
+
+}
+
+.product-container p{
+    font-size:x-small;
+}
+/*6월 5일 animation 만드는 방법
+1, 시작 스타일 만들기
+2. 최종 스타일 만들기 */
+
+.overlay-wrap{
+    position:absolute;
+    width:100%;
+    height: 100%;
+    overflow: hidden;/*넘치는 부분을 안보이게 숨기는 기능*/
+}
+
+.overlay-black p{
+    padding-top: 20%;
+    font-size:60px;
+    color:white;
+}
+
+.overlay-black{
+    width:100%;
+    height: 100%;
+    background: rgba(0,0,0,0.3);
+    margin-top:150%;
+    opacity: 0;
+    transition : all 1s;
+}
+
+/*overlay-wrap에 hover가 ㅇ로라가면
+overlay-black에 변화가 생기게 해라 */
+.overlay-wrap:hover .overlay-black{
+    margin-top:50%;
+    opacity: 1;
+}
+
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    opacity: 0;/*1.시작 스타일 주기*/
+    transition : all 1s;/*4. transition부여
+    위에 있는 스타일이 변하면 1초동안 서서히 변경해라 */
+    transition-timing-function: cubic-bezier();
+    /*transition의 속도를 조정할 수 있는 function
+    CSS에만 가능 */
+}
+
+/*3.트리거 주기*/
+.overlay:hover{
+    opacity: 1;/*1.최종 스타일 주기*/
+}
+
+
+.shop-bg{
+    background-color: #eee;
+    padding:20px;
+}
+.shop-container{
+    display: flex;
+    width:90%;
+    margin:auto;
+}
+.shop-item{
+    width:33%;
+    padding: 10px;
+}
+.shop-item img{
+    width:100%;
+    display: block;/*이미지 뒤엔 보이지 않는 선이 있어서 이 코드 필요*/
+}
+
+/*6월 4일*/
+/*반응형웹페이지 필수*/
+/*media query 문법은 css파일 최하단에 보통 존재*/
+
+
+/*max-width의 단위가 breakpoint
+이 breakpoint의 기준 px값은 많이 사용되는 px를 사용하길 권장
+    태블릿 디자인에 따라 1200px 992px 
+    모바일 디자인에 따라 768px 576px 주로 사용됨
+
+breakpoint별 media qurey 최대 3~4개 권장. 너무 많으면 관리하기 힘들어 
+
+*/
+/* 현 브라우저 스크린이
+1200px 이하가 될때 해당 클래스의 font-size가 조정이 된다 */
+
+/*동일한 쿼리를 추가할 수 있다. 
+크기에 따라 font-size가 변하는 반응형 웹 구현가능*/
+@media screen and (max-width: 1200px){
+    .product-container{
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        margin:auto;
+    }
+    .line-break{
+        flex-basis:100%;
+        width: 0;
+        height:0;
+    }
+
+
+}
+
+@media screen and (max-width: 768px){
+    .product-container{
+        display:flex;
+        flex-direction: column; 
+        justify-content: center;
+        align-items: center;
+        margin:auto;
+    }
+    .item{
+        padding:5px;
+    }
+
+
+}

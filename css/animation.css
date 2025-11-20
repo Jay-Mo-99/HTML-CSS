@@ -1,0 +1,180 @@
+/*layout2.html*/
+@font-face {
+    font-family: "GMarket-Bold";
+    src: url("../Font/static/GmarketSansBold.woff");
+}
+@font-face {
+    font-family: "GMarket-Medium";
+    src: url("../Font/static/GmarketSansMedium.woff");
+}
+@font-face {
+    font-family: "GMarket-Light";
+    src: url("../Font/static/GmarketSansLight.woff");
+}
+/*개발 시작 전에 div에 border-box주고 시작해도 가능
+body에도 margin 0px 주면 나중에 편함 */
+div{
+    box-sizing: border-box;
+}
+body{
+    margin:0px;
+    font-family: "GMarket-Medium";
+}
+
+.ani-text{
+    text-align: center;
+    height:20%;
+    
+}
+.ani-text:hover{
+    animation-name: go-left-right;
+    animation-duration: 1s;
+    animation-delay: 2s;
+    animation-iteration-count: 5;
+}
+
+.ani-btn{
+    margin:30%;
+    padding:20px;
+    background-color: skyblue;
+    color:white;
+    border:none;
+
+    border-radius: 5px;
+
+}
+
+.ani-btn:hover{
+    animation-name: ani-btn;
+    animation-duration: 1s;
+}
+
+.ani-symbol{
+    margin:25%;
+}
+
+.ani-symbol:hover{
+    animation-name: ani-symbol;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;/*애니메이션 끝나도 유지*/
+}
+
+.ani-menu{
+    background-color: black;
+    width: 10%;
+    height:100%;
+    position: fixed;
+    z-index: 5;
+    color:white;
+    text-align: right;
+    padding:20px;
+    transition: all 1s;/*ani-menu에 keyframe안쓸꺼면 필요*/
+    animation-fill-mode: forwards;
+
+}
+.ani-menu-head{
+    margin-top:0;
+    
+    
+}
+
+.ani-menu-item{
+    transform: translateX(-250px);
+    font-family: "GMarket-Light";
+    margin-top:20px;
+}
+
+.ani-menu:hover{
+     width:30%;
+    text-align: center; 
+
+}
+
+.ani-menu:hover .ani-menu-item{
+    animation-name: ani-menu-item;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+
+}
+@keyframes ani-menu{
+    0%{
+        transform: translateX(0px); 
+
+    }
+    100%{
+        width:30%;
+        text-align: center;
+    }
+}
+@keyframes ani-menu-item{
+    0%{
+        transform: translateX(-250px) skew(0deg);
+    }
+    10%{
+        transform: translateX(-30px) skew(0deg);
+    }
+    25%{
+        
+        transform: translateX(0px) skew(0deg);
+    }
+    50%{
+        transform: translateX(150px) skew(-30deg);
+    }
+    100%{
+        text-align: center;
+        transform: translateX(0px) skew(0deg);
+    }
+}
+
+@keyframes ani-symbol{
+    25%{
+        transform : rotate(-30deg);
+    }
+
+    100%{
+        transform : rotate(45deg) scale(5);
+    }
+}
+
+@keyframes ani-btn{
+    0%{
+        transform : rotate(-10deg);
+    }
+    20%{
+        transform : rotate(0deg);
+    }
+    40%{
+        transform : rotate(10deg);
+    }
+    60%{
+        transform : rotate(0deg);
+    }
+    80%{
+        transform : rotate(-10deg);
+    }
+    100%{
+        transform : rotate(0deg);
+    }
+
+}
+
+@keyframes go-left-right{
+    0%{
+        transform: translateX(0px);
+        background-color: red;
+    }
+
+    50%{
+        transform: translateX(-100px);
+        background-color: green;
+    }
+    75%{
+        transform: translateX(100px);
+        background-color: blue;
+    }
+    100%{
+        transform: translateX(0px);
+        background-color: purple;
+    }
+
+}

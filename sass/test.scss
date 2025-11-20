@@ -1,0 +1,93 @@
+@use 'reset';
+
+/*Variable*/
+$main-color:#2a4cb2;
+$main-padding:20px;
+$main-font:"GMarket-Light";
+
+$btn-width:100px;
+$btn-height:50px;
+
+
+body{
+    margin:0px;
+    font-family: $main-font;
+    color: $main-color;
+    padding: $main-padding;
+}
+div{
+    box-sizing: border-box;
+}
+
+.main-bg{
+    background-color:bisque;
+    h4{
+        color: reset.$sub-color;
+    }
+    button{
+        background-color:#2a4cb2;
+        color:white;
+        border:none;
+        padding:$main-padding;
+    }
+}
+
+%btn{
+    width: $btn-width;
+    height: $btn-height;
+    padding: $main-padding;
+    color:white;
+    border:none;
+}
+
+.btn-black{
+    @extend %btn;
+    background-color: black;
+}
+
+.btn-magenta{
+    @extend %btn;
+    background-color: magenta;
+}
+
+.btn-green{
+    @extend %btn;
+    background-color: green;
+}
+
+%div{
+    width: 200px;
+    height: 200px;
+    padding:20px;
+    color:white;
+}
+
+.div-red{
+    @extend %div;
+    background-color:red;
+}
+.div-green{
+    @extend %div;
+    background-color:green;
+}
+.div-blue{
+    @extend %div;
+    background-color:blue;
+}
+
+@mixin font-style($param, $param2, $param3, $param4){
+    font-size: $param;
+    letter-spacing: $param2;
+    #{ $param3 }: $param4;
+}
+
+h2{
+    @include font-style(40px,1px,color,red);
+
+}
+h3{
+    @include font-style(30px,1px,background-color,blue);
+}
+h4{
+    @include font-style(20px,1px,color,green);
+}

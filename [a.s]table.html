@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!--5/30 table/vergin-allign-->
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link href="css/table.css" rel="stylesheet">
+        <title>Cart Documnet</title>
+    </head>
+    <body>
+        <div class="cart-background">
+      
+            <table class="cart-table">
+                <h3>Your Shopping Cart</h3>
+                <thead>
+                    <tr>
+                        <!--td의 width의 부여 : td의 최대폭(글자때문에 최소는 제한이 있어)
+                            한 열만 width를 부여해도 다른 tr의 td에 같이 부여됨
+                        -->
+                        <!--
+                        -->
+                        <th></th>
+                        <th >ITEM</th>
+                        <th>AMOUNT</th>
+                        <th>PRICE</th>
+                        <th>TOTAL</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="./img/blue.jpg"></td>
+                        <td>ADOR
+                            <p>The 1st Album of NewJeans</p>
+                        </td>
+                        <td>1</td>
+                        <td>$3,000</td>
+                        <td>$3,000</td>
+                    </tr>
+                    <tr>
+                        <td><img src="./img/zero.png"></td>
+                        <td>ADOR
+                            <p>Single promotion album with Coke-zero-sugar</p>
+                        </td>
+                        <td>1</td>
+                        <td>$4,000</td>
+                        <td>$4,000</td>
+                    </tr>
+                    <tr>
+                        <td colspan="5" style="text-align: right;">$7,000</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+            <button class="btn">Choose payment method</button>
+
+            <input class="input-test">
+            <a href="./[a.s]creating blog lists.html" class="custom-link">Link</a>
+        </div>
+        <!--코드양 줄이는 class 작명법: 재사용(중복줄이기)
+            Object Oriented CSS(OOCSS): 뼈대 CSS와 살점 CSS를 분리하는 방법 -->
+        <button class="main-btn bg-red">RED</button>
+        <button class="main-btn bg-blue f-mid">BLUE</button>
+
+        <!-- class 작명법: Block__Element--Modifier
+                          덩어리이름__역할--세부특징-->
+
+        <!--필수는 아닌데 강사는 oocss 로 코딩양 줄이는거 선호
+            요즘은 React,Vue로 HTML 을 만들어서 OOCSS나 BEM 안써도 잘함-->
+        <div class="profile">
+            <img class="profile__img">
+            <h4 class="profile__title"></h4>
+            <p class="profile__content"></p>
+            <button class="profile__btn--back">Button1</button>
+            <button class="profile__btn--loginPage">Button2</button>
+        </div>
+
+
+    </body>
+
+</html>

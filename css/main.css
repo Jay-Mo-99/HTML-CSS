@@ -1,0 +1,249 @@
+/*
+***<CSS 우선순위>***
+*   1. html 파일에 직접 style > #id> .class > div,h1 로 css
+*   2. .class 형식 추천 
+*/
+
+/*font 는 woff 사용 권장 -> 용량 이득, 한두개만 
+* font-weight 로 굵기 설정하면 못생겨짐. 
+* Google Fonts로 폰트파일 호스팅 하면 로딩시간/트래픽 단축 가능
+* 폰트가 가끔 깨져있음 -> transform:rotate(0.03deg) -> 부드러워져
+*/
+
+@font-face {
+    font-family: "GMarket-Bold";
+    src: url("../Font/static/GmarketSansBold.woff");
+}
+@font-face {
+    font-family: "GMarket-Medium";
+    src: url("../Font/static/GmarketSansMedium.woff");
+}
+@font-face {
+    font-family: "GMarket-Light";
+    src: url("../Font/static/GmarketSansLight.woff");
+}
+
+body{
+
+    font-family: "GMarket-Light";
+    transform : rotate(0.04deg); 
+}
+
+.img{
+display:block; 
+margin-left:auto; 
+margin-right:auto;
+}
+
+.title{
+    text-align: center;
+    font-family: "GMarket-Bold";
+}
+
+
+.mainPara{
+    width: 80%; 
+    margin: 0 auto; 
+
+}
+
+
+
+.skill-container{
+    display: flex;
+    align-items: stretch;
+    font-size:x-small;
+}
+
+.skill-container>div{
+
+    background-color: #BA8194;
+    color:white;
+
+    margin: 10px;
+    padding:15px;
+    text-align: center;
+    border-radius: 5px;
+    font-family: "GMarket-Bold";
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    
+    
+}
+
+/*
+*
+*layout1.html
+**/
+.container{
+    width:800px;
+
+}
+
+.header{
+    width:100%; 
+    height:100px;
+    background: #F2E8F2;
+}
+
+/*div는 하나의 가로행을 차지하니 
+float로 억지로 왼쪽으로 붙여줘 */
+.left-menu{
+    width:20%;
+    height:400px;
+    background: #D8BFD8;
+    /* float:left;  */
+
+    /*display:block 한행 전부 차지*/
+    /*display:inline-block 내 크기만큼 차지*/
+    display: inline-block;
+    /* vertical-align: top;  display 가 inlne / inline-block 요소들에만 상하정렬*/
+    /* vertical-align: top; element는 text에 있는 base line위에 존재하려는 움직임이 있는데 
+    그것을 컨트롤하는 역할. */
+    vertical-align: top; 
+
+}
+
+.right-content{
+    width:80%;
+    height:400px;
+    background: #977399;
+    /* float:left; */
+    display: inline-block;
+}
+
+/*위의 div들은 float로 "떠있다"
+따라서 footer div는 float 전의 div 뒤에 바로 온다 
+따라서 float 쓴 이후엔 clear:both 로 float뒤에 div가 오게 함*/
+.footer{
+    width:100%;
+    height:100px;
+    background: #806481;
+    /* clear: both; */
+    display: inline-block;
+}
+
+/*
+*
+*
+*layout1.html
+* navbar
+*
+*
+**/
+.navbar{
+    width: 800px;
+    margin-left:auto;
+    margin-right:auto;
+    background-color: #eee;
+    text-align: center;
+    margin-top: 0;
+}
+
+
+.navbar li{
+    display : inline-block;
+    width:60px;
+    text-align: center;
+    color:red;
+
+    padding: 10px;
+    font-size: xx-small;
+    border-radius:5px;
+    font-family: "GMarket-Medium";
+    
+}
+.navbar li>a>span{
+
+    color:red;
+
+}
+
+.navbar a{
+    text-decoration: none; /*link 걸린 요소에 밑줄 없어지게*/
+    color:inherit;/*link 클릭해도 보라색으로 안변하게*/
+}
+/*
+*
+*layout1.html
+* Assignment of inline block
+**/
+
+.total-container{
+    width:800px;
+    height:200px;
+    margin-left:auto;
+    margin-right:auto;
+}
+.container1{
+    width:80%;
+    height:100%;
+    float:left;
+}
+.title{
+    margin-top:15px;
+    width:90%;
+    height:20%;
+    margin-left:15px;
+    display:inline-block;
+}
+.title-img{
+    width:50px;
+    float:left;
+
+}
+.flower{
+   
+    width:100%;
+    height:100%;
+
+}
+.title-box{
+    text-align: left;
+    font-size:x-small;
+    float:left;
+    font-family: "GMarket-Medium";
+    height:10%;
+    width:80%;
+
+    margin-top:15px;
+
+}
+.title-name{
+    font-family: "GMarket-Medium";
+    font-size: small;
+    margin:0%;
+}
+.title-time{
+    display: inline-block;
+    font-size: x-small;
+    margin:0%;
+    font-family: "GMarket-Light";
+
+}
+
+
+
+.content{
+    clear:both;
+    width:90%;
+    height:80%;
+    margin-top:15px;
+    margin-left:15px;
+}
+.content-title{
+    font-family: "GMarket-Bold";
+    margin-bottom:15px;
+}
+
+.container2{
+    width:20%;
+    height:100%;
+    float:left;
+
+}
+
+.rabbit{
+    width:100%;
+    height:100%;
+
+}

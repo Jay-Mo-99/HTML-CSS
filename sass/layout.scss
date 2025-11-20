@@ -1,0 +1,137 @@
+@use 'reset';
+
+$main-margin:10px;
+$main-padding:20px;
+$main-width:80%;
+
+
+
+%ol-active{
+    background-color: rgb(61, 39, 254);
+    color:white;
+    
+}
+
+ul{
+    width: $main-width;
+    ol
+    {
+        padding:$main-padding;
+        border:1px solid #eee;
+    }
+    ol:hover{
+        @extend %ol-active;
+    }
+}
+
+%alert{
+    font-size:small;
+    margin: $main-margin;
+    padding: 15px;
+    width: $main-width;
+    font-family: "GMarket-Medium";
+    p{
+        a{
+            font-family: "GMarket-Bold";
+        }
+    }
+    
+}
+
+@mixin alert($param-bc,$param-c){
+    @extend %alert;
+    background-color: $param-bc;
+    color:$param-c;
+}
+
+.alert-green{
+    @include alert(#DFEFD7,#497843);
+}
+.alert-blue{
+    @include alert(#D9EDF7,#3C7692);
+}
+.alert-yello{
+    @include alert(#FCF8E3,#907244);
+}
+
+
+
+@mixin col($param-width){
+    float:left;
+    width:$param-width;
+    border:1px solid gray;
+    background-color: lavender;
+    padding:$main-padding;
+    margin-top: 10px;
+    height:15px;
+    font-size:small;
+    
+    
+}
+
+@mixin col-md($param-width){
+    float:left;
+    width:$param-width;
+    border:1px solid gray;
+    background-color: lightgreen;
+    color:green;
+    padding:$main-padding;
+    margin-top: 10px;
+    height:15px;
+    font-size:small;
+       
+}
+
+.row{
+    overflow: hidden;
+    .col-12{
+        @include col(100%);
+    }
+    .col-11{
+        @include col(91.67%);
+    }
+    .col-10{
+        @include col(83.33%);
+    }
+    .col-9{
+        @include col(75%);
+    }
+    .col-8{
+        @include col(66.67%);
+    }
+    .col-7{
+        @include col(58.33%);
+    }
+    .col-6{
+        @include col(50%);
+    }
+    .col-5{
+        @include col(41.67%);
+    }
+    .col-4{
+        @include col(33.3%);
+    }
+    .col-3{
+        @include col(25%);
+    }
+    .col-2{
+        @include col(16.67%);
+    }
+    .col-1{
+        @include col(8.33%);
+    }
+
+        
+}
+
+.row::after{
+   
+    clear:both;
+    float:none;
+}
+
+@media screen and (min-width: 768px) {
+    .col-md-6{
+      @include col-md(50%);
+    }
+  }

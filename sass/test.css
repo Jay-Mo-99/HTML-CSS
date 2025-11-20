@@ -1,0 +1,106 @@
+@charset "UTF-8";
+/*layout2.html*/
+@font-face {
+  font-family: "GMarket-Bold";
+  src: url("../Font/static/GmarketSansBold.woff");
+}
+@font-face {
+  font-family: "GMarket-Medium";
+  src: url("../Font/static/GmarketSansMedium.woff");
+}
+@font-face {
+  font-family: "GMarket-Light";
+  src: url("../Font/static/GmarketSansLight.woff");
+}
+/*개발 시작 전에 div에 border-box주고 시작해도 가능
+body에도 margin 0px 주면 나중에 편함 */
+div {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
+  font-family: "GMarket-Medium";
+}
+
+/*Variable*/
+body {
+  margin: 0px;
+  font-family: "GMarket-Light";
+  color: #2a4cb2;
+  padding: 20px;
+}
+
+div {
+  box-sizing: border-box;
+}
+
+.main-bg {
+  background-color: bisque;
+}
+.main-bg h4 {
+  color: brown;
+}
+.main-bg button {
+  background-color: #2a4cb2;
+  color: white;
+  border: none;
+  padding: 20px;
+}
+
+.btn-green, .btn-magenta, .btn-black {
+  width: 100px;
+  height: 50px;
+  padding: 20px;
+  color: white;
+  border: none;
+}
+
+.btn-black {
+  background-color: black;
+}
+
+.btn-magenta {
+  background-color: magenta;
+}
+
+.btn-green {
+  background-color: green;
+}
+
+.div-blue, .div-green, .div-red {
+  width: 200px;
+  height: 200px;
+  padding: 20px;
+  color: white;
+}
+
+.div-red {
+  background-color: red;
+}
+
+.div-green {
+  background-color: green;
+}
+
+.div-blue {
+  background-color: blue;
+}
+
+h2 {
+  font-size: 40px;
+  letter-spacing: 1px;
+  color: red;
+}
+
+h3 {
+  font-size: 30px;
+  letter-spacing: 1px;
+  background-color: blue;
+}
+
+h4 {
+  font-size: 20px;
+  letter-spacing: 1px;
+  color: green;
+}/*# sourceMappingURL=test.css.map */

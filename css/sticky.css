@@ -1,0 +1,42 @@
+/*layout2.html*/
+@font-face {
+    font-family: "GMarket-Bold";
+    src: url("../Font/static/GmarketSansBold.woff");
+}
+@font-face {
+    font-family: "GMarket-Medium";
+    src: url("../Font/static/GmarketSansMedium.woff");
+}
+@font-face {
+    font-family: "GMarket-Light";
+    src: url("../Font/static/GmarketSansLight.woff");
+}
+/*개발 시작 전에 div에 border-box주고 시작해도 가능
+body에도 margin 0px 주면 나중에 편함 */
+div{
+    box-sizing: border-box;
+}
+body{
+    margin:0px;
+    font-family: "GMarket-Medium";
+    background-color: gray;
+    height:3000px;
+}
+.image{
+    float:right;
+    width:400px;
+    position:sticky;
+    top:100px;
+}
+
+.text{
+    float:left;
+    width:300px;
+}
+
+.gray-box{
+    background-color: lightgrey;
+    height:2000px;
+    margin-top: 500px;
+    
+}

@@ -1,0 +1,107 @@
+/*layout2.html*/
+@font-face {
+    font-family: "GMarket-Bold";
+    src: url("../Font/static/GmarketSansBold.woff");
+}
+@font-face {
+    font-family: "GMarket-Medium";
+    src: url("../Font/static/GmarketSansMedium.woff");
+}
+@font-face {
+    font-family: "GMarket-Light";
+    src: url("../Font/static/GmarketSansLight.woff");
+}
+div{
+    box-sizing: border-box;
+}
+body{
+    margin:0px;
+    font-family: "GMarket-Bold";
+}
+
+.background{
+    width:100%;
+    padding:5%;
+
+}
+
+h3, .link{
+    color:#274970;
+    font-family: "GMarket-Medium";
+
+}
+.link{
+    font-size:small;
+}
+
+tr{
+    border: 1px solid #98B1B9;
+    height: 50px;
+   
+}
+
+table{
+    border-collapse: collapse;/*table은 기본적으로 틈이 있는데
+    위 코드로 틈을 없애준다*/
+    width:50%;
+    border-radius: 10px;
+}
+
+.w-100{
+    width:100%;
+    padding:10px;
+    float:left;
+}
+
+.w-50{
+    width:50%;
+    padding:10px;
+    float:left;
+}
+.w-clear{
+    clear:both;
+}
+
+.payment-button{
+    background-color: #294A70;
+    color:white;
+    padding:20px;
+    float:right;
+    font-family: "GMarket-Light";
+    border-radius: 5px;
+    border: none;
+
+    
+}
+
+.item-image{
+    width:20%;
+    height: 80px;
+    float:left;
+
+}
+
+.item-title{
+    margin-top: 20px;
+    margin-bottom: 0;
+    margin-left: 100px;
+    font-family: "GMarket-Bold";
+    color:black;
+    text-align: left;
+    vertical-align: middle;
+    
+}
+
+.item-content{
+    margin: 0;
+    margin-left: 100px;
+    font-family: "GMarket-Medium";
+    font-size:x-small;
+    text-align: left;
+
+
+}
+
+.td-total{
+    color:#294A70;
+}

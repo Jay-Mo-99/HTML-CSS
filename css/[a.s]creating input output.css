@@ -1,0 +1,83 @@
+@font-face {
+    font-family: "GMarket-Medium";
+    src: url("../Font/static/GmarketSansMedium.woff");
+}
+body{
+    font-family: "GMarket-Medium";
+}
+input,textarea,div {
+    box-sizing: border-box;
+    /*위 속성을 설정해야 내가 설정한 width가
+    padding margin 다 포함한 width로 적용됨*/
+}
+
+.form-background{
+    background-color: black;
+    padding:30px;
+}
+
+.form-white{
+    background-color: white;
+    padding:30px;
+    width:80%;
+    max-width: 500px;
+    margin:auto;/*가운데정렬*/
+}
+
+.form-input-email{
+    border-radius: 5px;
+    padding:10px;
+    font-size:20px;
+    border:1px solid black;
+    width:100%;/*실제 width는 
+    100%+20px임 */
+
+}
+.w-100{
+    width:100%;
+    padding:10px;
+    float:left;
+}
+
+.w-50{
+    width:50%;
+    padding:10px;
+    float:left;
+}
+
+.form-input{
+    width:100%;
+    border-radius: 5px;
+    padding:10px;
+    border:1px solid black;
+
+}
+
+.form-input-textarea{
+    height:250px;
+}
+
+.w-clear{
+    clear:both;
+}
+
+.sub, .submit-button-div {
+    float:left;
+}
+
+.form-submit{
+    /*float 가 아닌 간단한 우측정렬*/
+    /* display:block;
+    margin-left:auto; */
+
+    /*살짝 뜨는게 거슬리면 float 추천 */
+
+    background-color: orange;
+    color: white;
+    padding:10px;
+    margin-left:250px;
+
+    border: none;
+    height:35px;
+}
+
